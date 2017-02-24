@@ -9,7 +9,7 @@ That progress continues till client disconnects.`
 Packets are like our communication. For example:  
 Client : Hello. Can i go in? (client sends login packet)  
 Server : Yes. You have met our requirement (server responds with LoginOk packet)  
-_or_ Server : Sorry. You can go in because.... (server responds with LoginFailed packet)  
+_or_ Server : Sorry. You can't go in because.... (server responds with LoginFailed packet)  
    
 ##How to write a private server in c#?  
 WIP
